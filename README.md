@@ -2,7 +2,7 @@
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hello, I'm Tharunkrishna M
 
-![CS at RVCE, web development and applied ML, projects and research at ACM RVCE](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3300&pause=1400&color=388BFD&width=560&height=32&lines=CS+at+RVCE;Web+development+%2B+applied+ML;Projects+%26+Research+%40+ACM+RVCE)
+![CS student, web development, deep learning](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3300&pause=1400&color=388BFD&width=560&height=32&lines=CS+at+RVCE;Web+development+%2B+applied+ML;Projects+%26+Research+%40+ACM+RVCE)
 
 <p>Passionate software developer specializing in AI/ML solutions and Web Development. I build applications that solve real-world problems using modern technologies and data-driven approaches.</p>
 
