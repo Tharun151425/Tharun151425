@@ -1,8 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,100:2563EB&amp;height=95&amp;section=header" width="100%" alt="" />
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hello, I'm Tharunkrishna M
+[![Resume](https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1aRRgMUimCjNa29xIQAE-QJ5ATBt6QL3P/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tharunkrishna-m/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/tharun151425/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tharun151425@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tharun151425)
 
-![CS student, web development, deep learning](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3300&pause=1400&color=388BFD&width=560&height=32&lines=CS+at+RVCE;Web+development+%2B+applied+ML;Projects+%26+Research+%40+ACM+RVCE)
+![CS student, web development, deep learning](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3300&pause=1400&color=388BFD&width=560&height=32&lines=CS+student;Web+development;Deep+learning)
 
 <p>Passionate software developer specializing in AI/ML solutions and Web Development. I build applications that solve real-world problems using modern technologies and data-driven approaches.</p>
 
