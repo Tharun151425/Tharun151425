@@ -11,6 +11,12 @@
 
 <p>Passionate software developer specializing in AI/ML solutions and Web Development. I build applications that solve real-world problems using modern technologies and data-driven approaches.</p>
 
+<a href="https://tharunkrishna-murali.vercel.app/">
+  <img src="assets/portfolio-banner.jpg" alt="Tharunkrishna M portfolio. Click to explore." width="100%" />
+</a>
+
+**[Play Night Circuit](https://uavision-night-circuit.vercel.app/) ↗** · Fly a drone through a neon city of project landmarks.
+
 ---
 
 ## 🚀 About Me
